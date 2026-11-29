@@ -385,5 +385,14 @@
     "duration_min": 19.92,
     "video_file": "podcast_ep43_20261128_084019.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 44,
+    "topic": "Le Jeu des Nuances : Maîtriser l'Art de la Suggestion Discrète en Milieu Professionnel",
+    "date": "2026-11-29T08:33:10.325827",
+    "duration_sec": 1223.62,
+    "duration_min": 20.39,
+    "video_file": "podcast_ep44_20261129_081807.mp4",
+    "platform": "YouTube"
   }
 ]
