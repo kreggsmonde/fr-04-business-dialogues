@@ -395,6 +395,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.39,
     "video_file": "podcast_ep44_20261129_081807.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 45,
+    "topic": "L'Art de la Dissuasion Subtile : Sécuriser ses Objectifs sans Escalade",
+    "date": "2026-11-30T09:44:37.586520",
+    "duration_sec": 1187.13,
+    "duration_min": 19.79,
+    "video_file": "podcast_ep45_20261130_092644.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
