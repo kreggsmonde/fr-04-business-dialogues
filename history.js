@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.79,
     "video_file": "podcast_ep45_20261130_092644.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "L'Art de la Déclaration d'Intention : Poser les Fondations d'une Collaboration Réussie",
+    "date": "2026-12-01T17:17:01.867371",
+    "duration_sec": 1229.45,
+    "duration_min": 20.49,
+    "video_file": "podcast_ep46_20261201_170034.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
