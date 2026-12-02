@@ -413,6 +413,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.49,
     "video_file": "podcast_ep46_20261201_170034.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 47,
+    "topic": "L'Art du Pont Verbal : Construire des Connexions Stratégiques dans la Diplomatie d'Entreprise",
+    "date": "2026-12-02T22:41:55.862345",
+    "duration_sec": 1214.06,
+    "duration_min": 20.23,
+    "video_file": "podcast_ep47_20261202_222319.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
