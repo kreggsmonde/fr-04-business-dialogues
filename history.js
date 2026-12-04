@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.23,
     "video_file": "podcast_ep47_20261202_222319.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "Executive Presentations That Command the Room",
+    "date": "2026-12-04T02:04:20.833789",
+    "duration_sec": 1453.44,
+    "duration_min": 24.22,
+    "video_file": "podcast_ep48_20261204_014421.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
