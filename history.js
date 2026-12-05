@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.22,
     "video_file": "podcast_ep48_20261204_014421.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "L'Art de la Manœuvre Discrète : Influence et Pouvoir sans Confrontation",
+    "date": "2026-12-05T09:00:36.915683",
+    "duration_sec": 1130.57,
+    "duration_min": 18.84,
+    "video_file": "podcast_ep49_20261205_084637.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
