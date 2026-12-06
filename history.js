@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.84,
     "video_file": "podcast_ep49_20261205_084637.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "L'Art de l'Orchestration Subtle : Diriger les Réunions sans Être Vraiment Vus",
+    "date": "2026-12-06T08:47:14.079671",
+    "duration_sec": 1172.78,
+    "duration_min": 19.55,
+    "video_file": "podcast_ep50_20261206_083228.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
