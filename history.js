@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.55,
     "video_file": "podcast_ep50_20261206_083228.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 51,
+    "topic": "L'Art du Silence Stratégique : Maîtriser les Espaces de Non-Dit pour l'Influence",
+    "date": "2026-12-07T09:39:58.930043",
+    "duration_sec": 1227.67,
+    "duration_min": 20.46,
+    "video_file": "podcast_ep51_20261207_092541.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
