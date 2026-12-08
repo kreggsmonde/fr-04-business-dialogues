@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.46,
     "video_file": "podcast_ep51_20261207_092541.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "L'Art de l'Échiquier Diplomatique : Mener la Conversation Tactique en Français Exécutif",
+    "date": "2026-12-08T11:54:23.016650",
+    "duration_sec": 1176.21,
+    "duration_min": 19.6,
+    "video_file": "podcast_ep52_20261208_113926.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
