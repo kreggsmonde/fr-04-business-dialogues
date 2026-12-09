@@ -467,6 +467,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.6,
     "video_file": "podcast_ep52_20261208_113926.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 53,
+    "topic": "L'Art du Contre-Argument Affûté : Désarmer l'Opposition avec Élégance et Logique",
+    "date": "2026-12-09T12:31:32.653541",
+    "duration_sec": 1134.79,
+    "duration_min": 18.91,
+    "video_file": "podcast_ep53_20261209_122026.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
