@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.91,
     "video_file": "podcast_ep53_20261209_122026.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "L'Art de la Prochaine Étape : Naviguer la Transition Post-Accord avec Maîtrise",
+    "date": "2026-12-10T15:20:37.726044",
+    "duration_sec": 1250.21,
+    "duration_min": 20.84,
+    "video_file": "podcast_ep54_20261210_150433.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
