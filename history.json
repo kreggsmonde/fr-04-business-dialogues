@@ -484,5 +484,14 @@
     "duration_min": 20.84,
     "video_file": "podcast_ep54_20261210_150433.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 55,
+    "topic": "L'Art de la Prospective Stratégique : Anticiper les Tendances pour Façonner l'Avenir de votre Carrière",
+    "date": "2026-12-11T16:23:43.497361",
+    "duration_sec": 1161.14,
+    "duration_min": 19.35,
+    "video_file": "podcast_ep55_20261211_160336.mp4",
+    "platform": "None"
   }
 ]
