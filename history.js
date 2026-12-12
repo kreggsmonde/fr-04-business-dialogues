@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.35,
     "video_file": "podcast_ep55_20261211_160336.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "L'Art de la Navigation Éthique : Maintenir son Intégrité dans les Zones Grises Professionnelles",
+    "date": "2026-12-12T15:36:37.614606",
+    "duration_sec": 1179.17,
+    "duration_min": 19.65,
+    "video_file": "podcast_ep56_20261212_152105.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
