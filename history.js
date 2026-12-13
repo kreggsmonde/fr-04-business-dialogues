@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.65,
     "video_file": "podcast_ep56_20261212_152105.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "L'Art de l'Écho Stratégique : Amplifier votre Influence par la Répétition Ciblée",
+    "date": "2026-12-13T14:20:44.226822",
+    "duration_sec": 1154.47,
+    "duration_min": 19.24,
+    "video_file": "podcast_ep57_20261213_140716.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
