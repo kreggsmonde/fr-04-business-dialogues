@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.24,
     "video_file": "podcast_ep57_20261213_140716.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 58,
+    "topic": "L'Art de l'Éloquence Discrète : Influencer les Décisions Clés par la Suggestion Subtile",
+    "date": "2026-12-14T15:34:17.649807",
+    "duration_sec": 1090.97,
+    "duration_min": 18.18,
+    "video_file": "podcast_ep58_20261214_151523.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
