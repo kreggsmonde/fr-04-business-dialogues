@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.18,
     "video_file": "podcast_ep58_20261214_151523.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "L'Art de la Rétroaction Stratégique : Réorienter les Trajectoires sans Briser la Confiance",
+    "date": "2026-12-15T20:19:17.618114",
+    "duration_sec": 1167.05,
+    "duration_min": 19.45,
+    "video_file": "podcast_ep59_20261215_195958.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
