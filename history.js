@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.45,
     "video_file": "podcast_ep59_20261215_195958.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 60,
+    "topic": "L'Art de la Présence Exécutive : Devenir Incontournable par la Maîtrise de Soi et du Discours",
+    "date": "2026-12-16T12:22:33.214023",
+    "duration_sec": 1231.54,
+    "duration_min": 20.53,
+    "video_file": "podcast_ep60_20261216_120358.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
