@@ -538,5 +538,14 @@
     "duration_min": 20.53,
     "video_file": "podcast_ep60_20261216_120358.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "L'Art de la Diplomatie de l'Ombre : Maîtriser l'Influence Discrète dans les Coulisses du Pouvoir",
+    "date": "2026-12-17T07:08:41.494171",
+    "duration_sec": 1213.54,
+    "duration_min": 20.23,
+    "video_file": "podcast_ep61_20261217_065246.mp4",
+    "platform": "YouTube"
   }
 ]
