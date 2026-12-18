@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.23,
     "video_file": "podcast_ep61_20261217_065246.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 62,
+    "topic": "L'Art de l'Équilibre Tactique : Naviguer les Alliances Changeantes en Français Exécutif",
+    "date": "2026-12-18T06:28:42.199282",
+    "duration_sec": 1196.52,
+    "duration_min": 19.94,
+    "video_file": "podcast_ep62_20261218_061312.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
