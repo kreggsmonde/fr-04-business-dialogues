@@ -556,5 +556,14 @@
     "duration_min": 19.94,
     "video_file": "podcast_ep62_20261218_061312.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "L'Art du Scénario Alternatif : Anticiper et Déjouer les Objections Inattendues en Français Exécutif",
+    "date": "2026-12-19T06:10:19.666125",
+    "duration_sec": 1190.26,
+    "duration_min": 19.84,
+    "video_file": "podcast_ep63_20261219_055522.mp4",
+    "platform": "None"
   }
 ]
