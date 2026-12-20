@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.84,
     "video_file": "podcast_ep63_20261219_055522.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "Navigating Office Politics and Difficult Bosses",
+    "date": "2026-12-20T06:09:28.484468",
+    "duration_sec": 1456.15,
+    "duration_min": 24.27,
+    "video_file": "podcast_ep64_20261220_055358.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
