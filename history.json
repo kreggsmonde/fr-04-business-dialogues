@@ -583,5 +583,14 @@
     "duration_min": 24.1,
     "video_file": "podcast_ep65_20261221_065208.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "L'Art de la Synchronisation Stratégique : Aligner vos Actions sur les Flux de Pouvoir Discrets",
+    "date": "2026-12-22T07:30:01.298878",
+    "duration_sec": 1157.76,
+    "duration_min": 19.3,
+    "video_file": "podcast_ep66_20261222_071751.mp4",
+    "platform": "YouTube"
   }
 ]
