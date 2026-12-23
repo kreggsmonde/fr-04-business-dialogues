@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.3,
     "video_file": "podcast_ep66_20261222_071751.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 67,
+    "topic": "Le Décodage des Sous-Entendus : Maîtriser la Communication Tacite pour l'Avantage Stratégique",
+    "date": "2026-12-23T07:11:26.751049",
+    "duration_sec": 1225.75,
+    "duration_min": 20.43,
+    "video_file": "podcast_ep67_20261223_065304.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
