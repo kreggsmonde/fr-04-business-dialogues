@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.43,
     "video_file": "podcast_ep67_20261223_065304.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "L'Art de la Manœuvre d'Influence par la Question Stratégique",
+    "date": "2026-12-24T07:18:52.113872",
+    "duration_sec": 1164.41,
+    "duration_min": 19.41,
+    "video_file": "podcast_ep68_20261224_070056.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
