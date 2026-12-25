@@ -610,5 +610,14 @@
     "duration_min": 19.41,
     "video_file": "podcast_ep68_20261224_070056.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 69,
+    "topic": "L'Art de la Carte de Visite Émotionnelle : Cultiver l'Empathie pour le Leadership Stratégique",
+    "date": "2026-12-25T07:40:51.998441",
+    "duration_sec": 1170.86,
+    "duration_min": 19.51,
+    "video_file": "podcast_ep69_20261225_072323.mp4",
+    "platform": "None"
   }
 ]
