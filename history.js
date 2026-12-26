@@ -620,6 +620,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.51,
     "video_file": "podcast_ep69_20261225_072323.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "L'Art du Recadrage Persuasif : Transformer les Obstacles en Opportunités Stratégiques",
+    "date": "2026-12-26T07:16:55.733145",
+    "duration_sec": 1205.93,
+    "duration_min": 20.1,
+    "video_file": "podcast_ep70_20261226_065844.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
