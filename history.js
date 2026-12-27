@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.1,
     "video_file": "podcast_ep70_20261226_065844.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "L'Art de la Reconstruction de Confiance : Réparer les Brèches dans les Relations Professionnelles",
+    "date": "2026-12-27T07:05:49.913853",
+    "duration_sec": 1162.25,
+    "duration_min": 19.37,
+    "video_file": "podcast_ep71_20261227_065117.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
