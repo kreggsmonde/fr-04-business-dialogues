@@ -638,6 +638,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.37,
     "video_file": "podcast_ep71_20261227_065117.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 72,
+    "topic": "L'Art de la Dynamique de Groupe : Piloter les Interactions pour une Synergie Exécutive",
+    "date": "2026-12-28T07:58:17.504049",
+    "duration_sec": 1236.34,
+    "duration_min": 20.61,
+    "video_file": "podcast_ep72_20261228_074254.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
