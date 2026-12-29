@@ -646,5 +646,14 @@
     "duration_min": 20.61,
     "video_file": "podcast_ep72_20261228_074254.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "L'Art de la Danse des Alliances : Naviguer les Intérêts Convergents et Divergents en Français Exécutif",
+    "date": "2026-12-29T08:07:11.291114",
+    "duration_sec": 1144.13,
+    "duration_min": 19.07,
+    "video_file": "podcast_ep73_20261229_075314.mp4",
+    "platform": "YouTube"
   }
 ]
