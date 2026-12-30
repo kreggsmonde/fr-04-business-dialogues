@@ -656,6 +656,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.07,
     "video_file": "podcast_ep73_20261229_075314.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 74,
+    "topic": "L'Art de la Persuasion Silencieuse : Influencer par l'Exemple et l'Action Discrète",
+    "date": "2026-12-30T07:53:49.594241",
+    "duration_sec": 1123.78,
+    "duration_min": 18.73,
+    "video_file": "podcast_ep74_20261230_073624.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
