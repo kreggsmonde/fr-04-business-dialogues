@@ -665,6 +665,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.73,
     "video_file": "podcast_ep74_20261230_073624.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "L'Art de la Présence Aura : Projeter une Confiance Inébranlable dans les Sphères Exécutives",
+    "date": "2026-12-31T08:00:22.774491",
+    "duration_sec": 1437.58,
+    "duration_min": 23.96,
+    "video_file": "podcast_ep75_20261231_074104.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
