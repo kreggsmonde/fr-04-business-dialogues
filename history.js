@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.96,
     "video_file": "podcast_ep75_20261231_074104.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 76,
+    "topic": "L'Art de la Proposition Irrésistible : Structurer vos Idées pour Convaincre les Décideurs",
+    "date": "2027-01-01T08:05:05.872335",
+    "duration_sec": 1392.38,
+    "duration_min": 23.21,
+    "video_file": "podcast_ep76_20270101_075155.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
