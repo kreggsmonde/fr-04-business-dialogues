@@ -682,5 +682,14 @@
     "duration_min": 23.21,
     "video_file": "podcast_ep76_20270101_075155.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "L'Art de l'Équilibre Subtil : Négocier des Compromis sans Sacrifier vos Objectifs Clés",
+    "date": "2027-01-02T07:44:47.762387",
+    "duration_sec": 1387.13,
+    "duration_min": 23.12,
+    "video_file": "podcast_ep77_20270102_072926.mp4",
+    "platform": "None"
   }
 ]
